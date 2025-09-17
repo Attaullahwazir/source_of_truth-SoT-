@@ -1,0 +1,1 @@
+console.log('stub github collector');

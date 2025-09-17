@@ -1,0 +1,4 @@
+system,username,email,role,scope,expires_on,manager,notes
+github,alice,alice@example.com,member,"repos:ai-estate|admin-panel",2025-12-31,manager@example.com,dev
+cloudflare,bob,bob@example.com,admin,"zones:arsanexus.com|ai-estate.io",2025-12-31,ops@example.com,
+mongo,app_user,dbops@example.com,readWrite,db:arsanexus_prod,2026-01-15,cto@example.com,service-account

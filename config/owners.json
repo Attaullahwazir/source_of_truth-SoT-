@@ -1,0 +1,5 @@
+{
+  "github": { "owner_email": "eng-owner@example.com", "slack_id": "U12345" },
+  "cloudflare": { "owner_email": "ops-owner@example.com", "slack_id": "U23456" },
+  "mongo": { "owner_email": "db-owner@example.com", "slack_id": "U34567" }
+}

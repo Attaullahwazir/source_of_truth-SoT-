@@ -1,0 +1,22 @@
+{
+  "name": "access-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "collect:github": "node scripts/pull_github.js",
+    "collect:cloudflare": "node scripts/pull_cloudflare.js",
+    "collect:mongo": "node scripts/pull_mongo.js",
+    "diff": "node scripts/diff_access.js",
+    "mfa": "node scripts/mfa_github.js",
+    "slack": "node scripts/slack_post.js",
+    "validate-sot": "node scripts/validate_sot.js",
+    "offboard": "node scripts/offboard_run.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^19.0.0",
+    "node-fetch": "^3.4.0",
+    "csv-parse": "^5.0.0",
+    "dayjs": "^1.11.0",
+    "mongodb": "^5.7.0"
+  }
+}
